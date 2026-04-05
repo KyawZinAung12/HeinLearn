@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HeinLearn</title>
+        <link rel="icon" href="images/logo.jpg">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+        <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    </head>
+
+    <body>
+
+    <!-- navbar start -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.png" width="55" height="55">
+            </a>
+
+            <!-- Toggle -->
+            <button class="navbar-toggler border-0" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNavDropdown">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover"
+                            href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover active"
+                            href="course.html">Course</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover"
+                            href="service.html">Service</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover"
+                            href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover"
+                            href="payment.html">Payment</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover"
+                            href="faq.html">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover"
+                            href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover"
+                            href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- CTA Button -->
+                <a href="course.html"
+                    class="btn btn-danger px-4 py-2 rounded-pill nav-btn mt-3 mt-sm-0">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </nav>
+    <!-- end navbar -->
+
+    <div class="pt-5 mt-5"></div>
+
+
+
+    <!-- start course -->
+    <div class="container my-5 py-5">
+        <h4 class="text-uppercase text-center fw-bold"><i class="fa-solid fa-square text-danger me-2 fa-xs"></i>Our Courses
+        <i class="fa-solid fa-square text-danger ms-2 fa-xs"></i>
+        </h4>
+        <p class="text-center h6">Enhance your skills with best Online courses.</p>
+        <div class="row">
+        <div class="col-12">
+            <div class="input-group mt-5">
+            <input type="text" id="searchInput" class="form-control" placeholder="Please search course name ..."
+                aria-label="Recipient's username" aria-describedby="button-addon2">
+            <button class="btn btn-danger btn-lg" type="button" id="button-addon2"><i
+                class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+        </div>
+        <div class="row mb-5 mt-3 pb-5" id="courseList">
+        <!-- CARD 1 -->
+        <div class="col-12 col-md-6 col-lg-4 my-3">
+            <div class="card course-card h-100">
+
+            <div class="course-img-wrapper">
+                <span class="course-badge">Popular</span>
+                <img src="images/course_php.jpg" class="course-img" alt="">
+            </div>
+
+            <div class="card-body">
+
+                <a href="course_detail.html" class="course-title d-block mb-2">
+                    Start Web Development With PHP Zoom Live Class
+                </a>
+
+                <div class="d-flex justify-content-between course-meta mb-2">
+                <span><i class="fa-solid fa-book-open text-danger me-1"></i>10 Lectures</span>
+                <span><i class="fa-solid fa-clock text-danger me-1"></i>4 Months+</span>
+                </div>
+
+                <hr>
+
+                <div class="d-flex justify-content-between align-items-center">
+                <span class="course-price">490,000 MMK</span>
+                <a href="#" class="btn btn-danger btn-sm px-3 rounded-pill course-btn">
+                    Join Now →
+                </a>
+                </div>
+
+            </div>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-12 col-md-6 col-lg-4 my-3">
+            <div class="card course-card h-100">
+
+            <div class="course-img-wrapper">
+                <span class="course-badge">Popular</span>
+                <img src="images/course_uiux.png" class="course-img" alt="">
+            </div>
+
+            <div class="card-body">
+
+                <a href="#" class="course-title d-block mb-2">
+                UI/UX & Figma Zoom Live Class
+                </a>
+
+                <div class="d-flex justify-content-between course-meta mb-2">
+                <span><i class="fa-solid fa-book-open text-danger me-1"></i>8 Lectures</span>
+                <span><i class="fa-solid fa-clock text-danger me-1"></i>2 Months</span>
+                </div>
+
+                <hr>
+
+                <div class="d-flex justify-content-between align-items-center">
+                <span class="course-price">300,000 MMK</span>
+                <a href="#" class="btn btn-danger btn-sm px-3 rounded-pill course-btn">
+                    Join Now →
+                </a>
+                </div>
+
+            </div>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="col-12 col-md-6 col-lg-4 my-3">
+            <div class="card course-card h-100">
+
+            <div class="course-img-wrapper">
+                <span class="course-badge">Popular</span>
+                <img src="images/course_wordpress.jpg" class="course-img" alt="">
+            </div>
+
+            <div class="card-body">
+
+                <a href="#" class="course-title d-block mb-2">
+                No Code Web Development Zoom Live Class
+                </a>
+
+                <div class="d-flex justify-content-between course-meta mb-2">
+                <span><i class="fa-solid fa-book-open text-danger me-1"></i>2 Lectures</span>
+                <span><i class="fa-solid fa-clock text-danger me-1"></i>2 Months</span>
+                </div>
+
+                <hr>
+
+                <div class="d-flex justify-content-between align-items-center">
+                <span class="course-price">250,000 MMK</span>
+                <a href="#" class="btn btn-danger btn-sm px-3 rounded-pill course-btn">
+                    Join Now →
+                </a>
+                </div>
+
+            </div>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="col-12 col-md-6 col-lg-4 my-3">
+            <div class="card course-card h-100">
+
+            <div class="course-img-wrapper">
+                <span class="course-badge">Popular</span>
+                <img src="images/byone.png" class="course-img" alt="">
+            </div>
+
+            <div class="card-body">
+
+                <a href="#" class="course-title d-block mb-2">
+                Start Web Development With PHP By One Section
+                </a>
+
+                <div class="d-flex justify-content-between course-meta mb-2">
+                <span><i class="fa-solid fa-book-open text-danger me-1"></i>10 Lectures</span>
+                <span><i class="fa-solid fa-clock text-danger me-1"></i>3 Months</span>
+                </div>
+
+                <hr>
+
+                <div class="d-flex justify-content-between align-items-center">
+                <span class="course-price">1,500,000 MMK</span>
+                <a href="#" class="btn btn-danger btn-sm px-3 rounded-pill course-btn">
+                    Join Now →
+                </a>
+                </div>
+
+            </div>
+            </div>
+        </div>
+
+
+        <!-- CARD 5 -->
+        <div class="col-12 col-md-6 col-lg-4 my-3">
+            <div class="card course-card h-100">
+
+            <div class="course-img-wrapper">
+                <span class="course-badge">Popular</span>
+                <img src="images/record_php.png" class="course-img" alt="">
+            </div>
+
+            <div class="card-body">
+
+                <a href="#" class="course-title d-block mb-2">
+                Start Web Development With PHP Record Class
+                </a>
+
+                <div class="d-flex justify-content-between course-meta mb-2">
+                <span><i class="fa-solid fa-book-open text-danger me-1"></i>10 Lectures</span>
+                <span><i class="fa-solid fa-clock text-danger me-1"></i>Life Time</span>
+                </div>
+
+                <hr>
+
+                <div class="d-flex justify-content-between align-items-center">
+                <span class="course-price">60,000 MMK</span>
+                <a href="#" class="btn btn-danger btn-sm px-3 rounded-pill course-btn">
+                    Join Now →
+                </a>
+                </div>
+
+            </div>
+            </div>
+        </div>
+        
+        </div>
+
+    </div>
+    <!-- end course -->
+
+
+
+  <!-- start footer -->
+  <footer class="footer bg-dark text-white pt-5">
+    <div class="container py-5">
+      <div class="row g-4">
+
+        <!-- Logo & About -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <img src="images/logo.png" alt="HeinLearn Logo" class="footer-logo mb-3">
+          <p class="text-white-50">
+            Join HeinLearn and upgrade your skills for a brighter future.
+          </p>
+
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="footer-social"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="footer-social"><i class="fa-brands fa-facebook-messenger"></i></a>
+            <a href="#" class="footer-social"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" class="footer-social"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="footer-title">Quick Links</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="course.html">Course</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+
+        <!-- Courses / Services -->
+        <div class="col-6 col-md-3 col-lg-3">
+          <h6 class="footer-title">Customer Service</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Payment</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Login</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <h6 class="footer-title">Contact</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="tel:09981769661"><i class="fa-solid fa-phone me-2"></i>09-09981769661</a></li>
+            <li><a href="mailto:contact@heinlearn.com"><i class="fa-solid fa-envelope me-2"></i>contact@heinlearn.com</a></li>
+            <li><a href="#"><i class="fa-solid fa-location-dot me-2"></i>Online Platform</a></li>
+            <li><a href="https://heinlearn.com/" target="_blank"><i class="fa-solid fa-globe me-2"></i>www.heinlearn.com</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider my-4">
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small text-white-50">
+        <span>© 2026 HeinLearn. All rights reserved.</span>
+        <span>Designed By HeinLearn</span>
+      </div>
+    </div>
+  </footer>
+  <!-- end footer -->
+
+
+  <script src="plugin/jquery.min.js"></script>
+  <script src="plugin/slick.js"></script>
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="fontawesome/js/all.min.js"></script>
+  
+</body>
+
+</html>
